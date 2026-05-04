@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐶 小狗品种百科</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">🐶 小狗品种百科</h1>
+      <p class="subtitle">探索超过 120 种犬类品种，了解它们的习性、饮食与饲养指南</p>
+    </div>
+  </header>
+
+  <!-- 搜索和筛选 -->
+  <section class="filters">
+    <div class="filters-inner">
+      <input type="text" id="searchInput" class="search-input" placeholder="🔍 搜索品种名称...">
+      <div class="filter-group">
+        <select id="sizeFilter" class="filter-select">
+          <option value="">全部体型</option>
+          <option value="超小型">超小型</option>
+          <option value="小型">小型</option>
+          <option value="中型">中型</option>
+          <option value="大型">大型</option>
+          <option value="巨型">巨型</option>
+        </select>
+        <select id="groupFilter" class="filter-select">
+          <option value="">全部分类</option>
+          <option value="牧羊犬">牧羊犬</option>
+          <option value="工作犬">工作犬</option>
+          <option value="玩具犬">玩具犬</option>
+          <option value="猎犬">猎犬</option>
+          <option value="运动犬">运动犬</option>
+          <option value="梗犬">梗犬</option>
+          <option value="视觉猎犬">视觉猎犬</option>
+          <option value="非运动犬">非运动犬</option>
+        </select>
+        <select id="legalFilter" class="filter-select">
+          <option value="">全部饲养状态</option>
+          <option value="legal">✅ 国内可养</option>
+          <option value="restricted">⚠️ 部分城市限制</option>
+          <option value="banned">❌ 多数城市禁养</option>
+        </select>
+      </div>
+      <span id="resultCount" class="result-count"></span>
+    </div>
+  </section>
+
+  <!-- 品种卡片网格 -->
+  <main class="breed-grid" id="breedGrid"></main>
+
+  <script src="js/data.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/bilibili_data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

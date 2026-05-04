@@ -1,0 +1,415 @@
+/* ========== 面包屑 ========== */
+.breadcrumb-bar {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+}
+
+.back-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: var(--primary-light);
+  transition: background 0.2s;
+}
+
+.back-link:hover { background: #fde2c4; }
+
+.breadcrumb-current {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.breadcrumb-current::before { content: "/"; margin-right: 10px; color: var(--border); }
+
+/* ========== 详情容器 ========== */
+.detail-container {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  padding: 0 24px;
+}
+
+.loading {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+}
+
+/* ========== 详情图片 ========== */
+.detail-image-wrap {
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.detail-photo {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  display: block;
+  background: #f5ebe0;
+}
+
+.loading-photo {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fef3e7, #fdebd0);
+  font-size: 4rem;
+  color: var(--text-muted);
+}
+
+.loading-photo p {
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+/* ========== 品种头部 ========== */
+.breed-hero {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 36px 32px;
+  margin-bottom: 24px;
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.breed-icon {
+  font-size: 5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.breed-title-area { flex: 1; min-width: 200px; }
+
+.breed-title-area h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.breed-title-area .en-name {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.breed-hero-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ========== 信息卡片 ========== */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 600px) {
+  .info-section { grid-template-columns: 1fr; }
+}
+
+.info-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.info-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-card h3 .emoji { font-size: 1.3rem; }
+
+.info-card p {
+  font-size: 0.92rem;
+  color: var(--text-light);
+  line-height: 1.75;
+}
+
+/* 全宽卡 */
+.info-card.full { grid-column: 1 / -1; }
+
+/* 饲养状态卡 */
+.legal-card {
+  grid-column: 1 / -1;
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  margin-bottom: 18px;
+}
+
+.legal-card.legal-ok {
+  background: linear-gradient(135deg, #dcfce7, #f0fdf4);
+  border: 2px solid #bbf7d0;
+}
+
+.legal-card.legal-warn {
+  background: linear-gradient(135deg, #fef3c7, #fffbeb);
+  border: 2px solid #fde68a;
+}
+
+.legal-card.legal-no {
+  background: linear-gradient(135deg, #fee2e2, #fef2f2);
+  border: 2px solid #fecaca;
+}
+
+.legal-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.legal-card p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.legal-ok h3 { color: #16a34a; }
+.legal-ok p { color: #166534; }
+
+.legal-warn h3 { color: #d97706; }
+.legal-warn p { color: #92400e; }
+
+.legal-no h3 { color: #dc2626; }
+.legal-no p { color: #991b1b; }
+
+/* 404 */
+.notfound {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+}
+
+.notfound .icon { font-size: 4rem; display: block; margin-bottom: 16px; }
+
+/* B站视频区 */
+.bilibili-section {
+  margin-top: 28px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.bilibili-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bilibili-header h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bilibili-more {
+  font-size: 0.85rem;
+  color: #fb7299;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.bilibili-more:hover { text-decoration: underline; }
+
+.bilibili-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.bilibili-loading, .bilibili-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 28px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.bilibili-empty a { color: #fb7299; font-weight: 500; }
+
+.bilibili-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fafafa;
+  text-decoration: none;
+  transition: transform 0.15s;
+  color: var(--text);
+}
+
+.bilibili-card:hover { transform: translateY(-2px); }
+
+.bilibili-card-img-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  overflow: hidden;
+  background: #eee;
+}
+
+.bilibili-card-img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bilibili-duration {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.bilibili-card-info {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bilibili-card-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--text);
+}
+
+.bilibili-card-author {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+.bilibili-card-stats {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* B站评价卡片 */
+.bilibili-reviews-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bilibili-review-card {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.bilibili-review-card:hover { background: #f5f0eb; }
+
+.bilibili-review-video {
+  flex-shrink: 0;
+  width: 160px;
+  height: 90px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  display: block;
+}
+
+.bilibili-review-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bilibili-review-play {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(0,0,0,0.65);
+  color: #fff;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+}
+
+.bilibili-review-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bilibili-review-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bilibili-review-title:hover { color: #fb7299; }
+
+.bilibili-review-author {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+.bilibili-review-desc {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.65;
+  margin: 0;
+  padding: 10px 14px;
+  background: #fff;
+  border-left: 4px solid #fb7299;
+  border-radius: 0 8px 8px 0;
+  white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+  .bilibili-review-card { flex-direction: column; }
+  .bilibili-review-video { width: 100%; height: 160px; }
+}
