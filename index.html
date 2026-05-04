@@ -7,18 +7,46 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- 顶部导航 -->
+  <!-- 顶部英雄区 -->
   <header class="header">
+    <div class="header-paws" aria-hidden="true">
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+      <span class="header-paw">🐾</span>
+    </div>
     <div class="header-inner">
-      <h1 class="logo">🐶 小狗品种百科</h1>
+      <span class="logo-icon">🐕</span>
+      <h1 class="logo">小狗品种百科</h1>
       <p class="subtitle">探索超过 120 种犬类品种，了解它们的习性、饮食与饲养指南</p>
+      <div class="header-stats">
+        <div class="header-stat">
+          <div class="header-stat-num">120+</div>
+          <div class="header-stat-label">犬种收录</div>
+        </div>
+        <div class="header-stat">
+          <div class="header-stat-num">8</div>
+          <div class="header-stat-label">品种分类</div>
+        </div>
+        <div class="header-stat">
+          <div class="header-stat-num">CN</div>
+          <div class="header-stat-label">国内政策参考</div>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- 搜索和筛选 -->
   <section class="filters">
     <div class="filters-inner">
-      <input type="text" id="searchInput" class="search-input" placeholder="🔍 搜索品种名称...">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" class="search-input" placeholder="搜索品种名称...">
+      </div>
       <div class="filter-group">
         <select id="sizeFilter" class="filter-select">
           <option value="">全部体型</option>
@@ -50,10 +78,88 @@
     </div>
   </section>
 
+  <!-- 收藏浮动小框 -->
+  <div class="fav-float" id="favFloat" style="display:none">
+    <button class="fav-float-btn" id="favFloatBtn">
+      <span class="fav-float-icon">❤️</span>
+      <span class="fav-float-count" id="favFloatCount">0</span>
+    </button>
+    <div class="fav-float-popup" id="favFloatPopup">
+      <div class="fav-float-head">
+        <span>❤️ 我的收藏</span>
+        <button class="fav-float-clear" id="favClear">清空</button>
+      </div>
+      <div class="fav-float-list" id="favBarList"></div>
+    </div>
+  </div>
+
+  <!-- 帮我选狗 -->
+  <section class="quiz-section" id="quizSection">
+    <div class="quiz-toggle" id="quizToggle">
+      <span>🐾 帮我选狗</span>
+      <span class="quiz-toggle-arrow">展开 ▼</span>
+    </div>
+    <div class="quiz-body" id="quizBody" style="display:none">
+      <p class="quiz-desc">回答几个问题，帮你找到最适合的狗狗品种</p>
+      <div class="quiz-questions" id="quizQuestions">
+        <div class="quiz-q">
+          <label>🏠 居住环境</label>
+          <select id="qHome"><option value="">请选择</option><option value="apt">公寓/小户型</option><option value="yard">有院子/大空间</option><option value="any">都可以</option></select>
+        </div>
+        <div class="quiz-q">
+          <label>🏃 每日运动时间</label>
+          <select id="qActivity"><option value="">请选择</option><option value="high">2小时以上</option><option value="mid">1小时左右</option><option value="low">30分钟以内</option></select>
+        </div>
+        <div class="quiz-q">
+          <label>🎓 养狗经验</label>
+          <select id="qExperience"><option value="">请选择</option><option value="newbie">新手</option><option value="seasoned">有经验</option><option value="pro">专业/资深</option></select>
+        </div>
+        <div class="quiz-q">
+          <label>📏 体型偏好</label>
+          <select id="qSize"><option value="">请选择</option><option value="small">小型/超小型</option><option value="medium">中型</option><option value="large">大型/巨型</option><option value="any">无所谓</option></select>
+        </div>
+        <div class="quiz-q">
+          <label>👶 家里有小孩吗</label>
+          <select id="qKids"><option value="">请选择</option><option value="yes">有小孩</option><option value="no">没有</option></select>
+        </div>
+      </div>
+      <button class="quiz-btn" id="quizSubmit">🔍 开始匹配</button>
+      <div class="quiz-results" id="quizResults"></div>
+    </div>
+  </section>
+
   <!-- 品种卡片网格 -->
   <main class="breed-grid" id="breedGrid"></main>
 
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" title="回到顶部">⬆</button>
+
+  <!-- 快速预览弹窗 -->
+  <div class="preview-overlay" id="previewOverlay">
+    <div class="preview-modal" id="previewModal"></div>
+  </div>
+
+  <!-- 底部对比栏 -->
+  <div class="compare-bar" id="compareBar">
+    <div class="compare-bar-inner">
+      <span class="compare-bar-title">⚖️ 品种对比</span>
+      <div class="compare-bar-slots">
+        <span class="compare-slot">选择品种</span>
+        <span class="compare-vs-divider">VS</span>
+        <span class="compare-slot">选择品种</span>
+      </div>
+      <button class="compare-bar-go" id="compareGoBtn" disabled>开始对比</button>
+    </div>
+  </div>
+
+  <!-- 可爱页脚 -->
+  <footer class="site-footer">
+    <div class="footer-paws">🐾 🐾 🐾</div>
+    <p>Made with ❤️  小狗百科 · {{BREED_COUNT}} 个品种</p>
+  </footer>
+
   <script src="js/data.js"></script>
+  <script src="js/images_prefetched.js"></script>
   <script src="js/images.js"></script>
   <script src="js/bilibili_data.js"></script>
   <script src="js/main.js"></script>

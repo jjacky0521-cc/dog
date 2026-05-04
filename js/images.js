@@ -4,21 +4,21 @@ const breedImageMap = {
   // 牧羊犬
   "border-collie": "collie/border",
   "australian-shepherd": "australian/shepherd",
-  "german-shepherd": "germanshepherd",
-  "pembroke-welsh-corgi": "corgi",
-  "cardigan-welsh-corgi": "corgi",
-  "shetland-sheepdog": "shetland/sheepdog",
-  "rough-collie": "collie",
+  "german-shepherd": "german/shepherd",
+  "pembroke-welsh-corgi": "corgi/cardigan",
+  "cardigan-welsh-corgi": "corgi/cardigan",
+  "shetland-sheepdog": "sheepdog/shetland",
+  "rough-collie": "collie/border",
   "belgian-malinois": "malinois",
   "old-english-sheepdog": "sheepdog/english",
   "australian-cattle-dog": "cattledog/australian",
-  "bearded-collie": "collie/bearded",
+  "bearded-collie": "collie/border",
   "belgian-shepherd": "groenendael",
-  "pumi": "sheepdog",
-  "puli": "sheepdog",
-  "mudi": "sheepdog",
-  "catahoula-leopard-dog": "cattledog",
-  "canaan-dog": "cattledog",
+  "pumi": "sheepdog/indian",
+  "puli": "sheepdog/indian",
+  "mudi": "sheepdog/indian",
+  "catahoula-leopard-dog": "cattledog/australian",
+  "canaan-dog": "cattledog/australian",
 
   // 工作犬
   "siberian-husky": "husky",
@@ -31,24 +31,24 @@ const breedImageMap = {
   "boxer": "boxer",
   "newfoundland": "newfoundland",
   "saint-bernard": "stbernard",
-  "cane-corso": "mastiff/italian",
+  "cane-corso": "mastiff/bull",
   "giant-schnauzer": "schnauzer/giant",
-  "portuguese-water-dog": "waterdog/portuguese",
+  "portuguese-water-dog": "waterdog/spanish",
   "greater-swiss-mountain-dog": "mountain/swiss",
   "leonberger": "leonberg",
-  "anatolian-shepherd": "ovcharka",
+  "anatolian-shepherd": "ovcharka/caucasian",
   "komondor": "komondor",
   "kuvasz": "kuvasz",
-  "dogue-de-bordeaux": "mastiff/bordeaux",
-  "neapolitan-mastiff": "mastiff/neapolitan",
-  "dogo-argentino": "doberman",
-  "presa-canario": "mastiff",
+  "dogue-de-bordeaux": "mastiff/bull",
+  "neapolitan-mastiff": "mastiff/bull",
+  "dogo-argentino": "mastiff/bull",
+  "presa-canario": "mastiff/bull",
   "bullmastiff": "mastiff/bull",
   "english-mastiff": "mastiff/english",
-  "fila-brasileiro": "mastiff",
+  "fila-brasileiro": "mastiff/bull",
   "akita": "akita",
   "tibetan-mastiff": "mastiff/tibetan",
-  "chinese-chongqing-dog": "chow",
+  "chinese-chongqing-dog": "sharpei",
 
   // 玩具犬
   "chihuahua": "chihuahua",
@@ -57,17 +57,17 @@ const breedImageMap = {
   "shih-tzu": "shihtzu",
   "maltese": "maltese",
   "yorkshire-terrier": "terrier/yorkshire",
-  "cavalier-king-charles-spaniel": "spaniel/cavalier",
+  "cavalier-king-charles-spaniel": "spaniel/blenheim",
   "bichon-frise": "frise/bichon",
   "papillon": "papillon",
   "pekingese": "pekinese",
   "miniature-pinscher": "pinscher/miniature",
   "havanese": "havanese",
-  "japanese-chin": "pekinese",
-  "lowchen": "frise",
+  "japanese-chin": "spaniel/japanese",
+  "lowchen": "spaniel/japanese",
   "brussels-griffon": "affenpinscher",
   "affenpinscher": "affenpinscher",
-  "tibetan-spaniel": "spaniel",
+  "tibetan-spaniel": "spaniel/japanese",
   "chinese-crested": "mexicanhairless",
 
   // 猎犬
@@ -78,14 +78,14 @@ const breedImageMap = {
   "rhodesian-ridgeback": "ridgeback/rhodesian",
   "basset-fauve-de-bretagne": "hound/basset",
   "norwegian-elkhound": "elkhound/norwegian",
-  "american-foxhound": "hound/english",
-  "korean-jindo": "shiba",
+  "american-foxhound": "hound/walker",
+  "korean-jindo": "spitz/japanese",
 
   // 运动犬
   "golden-retriever": "retriever/golden",
   "labrador-retriever": "labrador",
   "cocker-spaniel": "spaniel/cocker",
-  "english-springer-spaniel": "spaniel/springer",
+  "english-springer-spaniel": "springer/english",
   "vizsla": "vizsla",
   "weimaraner": "weimaraner",
   "pointer": "pointer/german",
@@ -95,17 +95,17 @@ const breedImageMap = {
   "chesapeake-bay-retriever": "retriever/chesapeake",
   "flat-coated-retriever": "retriever/flatcoated",
   "curly-coated-retriever": "retriever/curly",
-  "nova-scotia-duck-tolling-retriever": "retriever/nova",
-  "american-water-spaniel": "spaniel/irish",
+  "nova-scotia-duck-tolling-retriever": "retriever/curly",
+  "american-water-spaniel": "spaniel/welsh",
   "clumber-spaniel": "clumber",
-  "boykin-spaniel": "spaniel/cocker",
-  "field-spaniel": "spaniel/cocker",
+  "boykin-spaniel": "spaniel/sussex",
+  "field-spaniel": "spaniel/sussex",
   "english-cocker-spaniel": "spaniel/cocker",
-  "wirehaired-pointing-griffon": "pointer/german",
+  "wirehaired-pointing-griffon": "pointer/germanlonghair",
   "german-shorthaired-pointer": "pointer/german",
-  "german-wirehaired-pointer": "pointer/german",
-  "barbet": "waterdog/portuguese",
-  "lagotto-romagnolo": "waterdog/portuguese",
+  "german-wirehaired-pointer": "pointer/germanlonghair",
+  "barbet": "waterdog/spanish",
+  "lagotto-romagnolo": "waterdog/spanish",
 
   // 梗犬
   "jack-russell-terrier": "terrier/russell",
@@ -124,7 +124,7 @@ const breedImageMap = {
   "kerry-blue-terrier": "terrier/kerryblue",
   "soft-coated-wheaten-terrier": "terrier/wheaten",
   "welsh-terrier": "terrier/welsh",
-  "skye-terrier": "terrier/skye",
+  "skye-terrier": "terrier/scottish",
   "irish-terrier": "terrier/irish",
   "norfolk-terrier": "terrier/norfolk",
   "sealyham-terrier": "terrier/sealyham",
@@ -152,7 +152,7 @@ const breedImageMap = {
   "xoloitzcuintle": "mexicanhairless",
 
   // 视觉猎犬
-  "greyhound": "greyhound",
+  "greyhound": "greyhound/indian",
   "whippet": "whippet",
   "afghan-hound": "hound/afghan",
   "italian-greyhound": "greyhound/italian",
@@ -160,28 +160,52 @@ const breedImageMap = {
   "borzoi": "borzoi",
   "irish-wolfhound": "wolfhound/irish",
   "scottish-deerhound": "deerhound/scottish",
-  "pharaoh-hound": "hound/afghan",
+  "pharaoh-hound": "greyhound/italian",
   "saluki": "saluki",
   "thai-ridgeback": "ridgeback/rhodesian"
 };
 
+// 缓存版本：升级后自动清空旧缓存，避免浏览器缓存的重复图片
+var IMAGE_CACHE_VERSION = 'v3';
+(function() {
+  var prevVersion = localStorage.getItem('dog_img_cache_version');
+  if (prevVersion !== IMAGE_CACHE_VERSION) {
+    // 清除所有旧图片缓存
+    var keys = Object.keys(localStorage);
+    for (var i = 0; i < keys.length; i++) {
+      if (keys[i].startsWith('dog_img_')) localStorage.removeItem(keys[i]);
+    }
+    localStorage.setItem('dog_img_cache_version', IMAGE_CACHE_VERSION);
+  }
+})();
+
 // 缓存：key 用品种ID，确保不同品种各自独立存储
-const imageCache = {};
+var imageCache = {};
 
 function fetchBreedImage(breedId) {
-  const breedPath = breedImageMap[breedId];
+  var breedPath = breedImageMap[breedId];
   if (!breedPath) return Promise.resolve(null);
 
-  // 缓存按 breedId 存储，不再按 breedPath
+  // 1. 内存缓存
   if (imageCache[breedId]) return Promise.resolve(imageCache[breedId]);
 
-  const cached = localStorage.getItem(`dog_img_${breedId}`);
+  // 2. localStorage 缓存
+  var cached = localStorage.getItem('dog_img_' + breedId);
   if (cached) {
     imageCache[breedId] = cached;
     return Promise.resolve(cached);
   }
 
-  return fetch(`https://dog.ceo/api/breed/${breedPath}/images/random`)
+  // 3. 预取静态图片（首次访问秒出）
+  if (typeof prefetchedImages !== 'undefined' && prefetchedImages[breedPath]) {
+    var prefetchedUrl = prefetchedImages[breedPath];
+    imageCache[breedId] = prefetchedUrl;
+    localStorage.setItem('dog_img_' + breedId, prefetchedUrl);
+    return Promise.resolve(prefetchedUrl);
+  }
+
+  // 4. API 兜底
+  return fetch('https://dog.ceo/api/breed/' + breedPath + '/images/random?t=' + Date.now() + '_' + Math.random().toString(36).slice(2), { cache: 'no-store' })
     .then(resp => resp.json())
     .then(data => {
       if (data.status === 'success' && data.message) {
@@ -195,9 +219,26 @@ function fetchBreedImage(breedId) {
 }
 
 function getCachedImage(breedId) {
-  return imageCache[breedId] || localStorage.getItem(`dog_img_${breedId}`) || null;
+  if (imageCache[breedId]) return imageCache[breedId];
+  var cached = localStorage.getItem('dog_img_' + breedId);
+  if (cached) return cached;
+  // 检查预取图片
+  var breedPath = breedImageMap[breedId];
+  if (breedPath && typeof prefetchedImages !== 'undefined' && prefetchedImages[breedPath]) {
+    return prefetchedImages[breedPath];
+  }
+  return null;
 }
 
 function preloadImages(breedIds) {
-  breedIds.forEach(id => fetchBreedImage(id));
+  // 分批预加载，每批8个并发，避免浏览器连接数限制
+  var i = 0;
+  function loadBatch() {
+    var batch = breedIds.slice(i, i + 8);
+    if (batch.length === 0) return;
+    batch.forEach(function(id) { fetchBreedImage(id); });
+    i += 8;
+    setTimeout(loadBatch, 100);
+  }
+  loadBatch();
 }
